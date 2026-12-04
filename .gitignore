@@ -1,0 +1,10 @@
+# Compiled binaries & Eclipse build outputs
+**/bin/
+*.class
+*.jar
+
+# OS & temporary Office files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
